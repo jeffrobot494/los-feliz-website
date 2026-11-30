@@ -48,15 +48,11 @@
 }
 
 /* Phone and tablet: one solid bar. Adopt now fills the row; back-to-top is
-   the icon on the right. Bar height and body padding are the same value, so
-   the last line of the footer sits above the bar. Padding stays when the bar
-   hides over the Adopt hero or an open application (no jump). The adoption
-   form page never shows the bar, so it drops the padding. */
+   the icon on the right. While the bar is showing, the page scrolls in the
+   space above it, so text cannot slide underneath. While it is hidden (Adopt
+   hero, an open application, the adoption form page) that inset is dropped,
+   so there is no empty band across the content. */
 @media (max-width: 991px) {
-	/* The bar is as tall as this inset. The page scrolls in the space above
-	   it, so a line of text can reach the bar and cannot slide underneath.
-	   The inset stays while the bar is hidden (hero, open application) so the
-	   page does not jump. The adoption form page has no bar and no inset. */
 	html {
 		height: 100%;
 		overflow: hidden;
@@ -71,15 +67,12 @@
 		padding-bottom: 0;
 		scroll-padding-bottom: 8px;
 	}
-	html:has(body.lfar-page-adoption-form) {
-		height: auto;
-		overflow: visible;
-	}
+	html.lfar-hero-cover body.lfar-page-adopt,
+	html.lfar-form-open body,
+	html.lfar-bar-off body,
 	body.lfar-page-adoption-form {
-		height: auto;
-		max-height: none;
-		overflow: visible;
-		padding-bottom: 0;
+		height: 100%;
+		max-height: 100%;
 	}
 	body:not(:has(.lfar-action-bar)) .adopt-now,
 	body:not(:has(.lfar-action-bar)) #toTop {
@@ -694,6 +687,22 @@ h3.pet-name {
 	.lfar-page-about .board.two {
 		grid-template-columns: minmax(0, 1fr);
 		max-width: 420px;
+	}
+}
+/* A last card left alone on its row sits in the center, at the same width
+   and height as the cards beside it. One column has no orphan. */
+@media (min-width: 901px) {
+	.lfar-page-about .board > .person:last-child:nth-child(3n + 1) {
+		grid-column: 1 / -1;
+		justify-self: center;
+		width: calc((100% - 48px) / 3);
+	}
+}
+@media (min-width: 601px) and (max-width: 900px) {
+	.lfar-page-about .board > .person:last-child:nth-child(odd) {
+		grid-column: 1 / -1;
+		justify-self: center;
+		width: calc((100% - 24px) / 2);
 	}
 }
 
