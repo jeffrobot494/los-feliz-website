@@ -49,5 +49,7 @@ if [ -n "$OLD_HOME" ] && [ "$OLD_HOME" != "$SITE_URL" ]; then
   $WP search-replace "$OLD_HOME" "$SITE_URL" --all-tables --precise --report-changed-only
 fi
 
+# The theme and plugin ship together. Normal activation retains existing connection options.
+$WP plugin activate lfar-instagram
 chown -R www-data:www-data /var/www/html/wp-content/uploads
 exec "$@"

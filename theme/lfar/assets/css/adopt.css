@@ -545,8 +545,8 @@ h3, .pet-name{font-size:30px}
 .story .tag .ig{width:14px;height:14px;fill:none;stroke:var(--accent);stroke-width:2.2}
 .story .tag .ig .dot{fill:var(--accent);stroke:none}
 .story[hidden]{display:none}
-.tales-note{font-family:inherit!important;font-weight:400!important;font-size:14px!important;color:var(--ink)!important;max-width:52ch!important;margin:22px auto 0!important}
-.tales-note strong{color:var(--accent)}
+.tails-note{font-family:inherit!important;font-weight:400!important;font-size:14px!important;color:var(--ink)!important;max-width:52ch!important;margin:22px auto 0!important}
+.tails-note strong{color:var(--accent)}
 .stories-close{text-align:center;margin-top:64px;position:relative;z-index:1}
 .stories-close p{font-family:var(--wp--preset--font-family--heading);font-weight:700;font-size:26px;line-height:1.35;color:var(--head);max-width:36ch;margin:0 auto 10px}
 .feat-card{position:relative;z-index:1;max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;background:var(--white);border:10px double var(--accent-soft);border-radius:var(--irregular);overflow:hidden}

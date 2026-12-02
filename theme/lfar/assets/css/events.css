@@ -1,0 +1,44 @@
+.lfar-page-events .events-search{background:#faf6fc;border:1px solid #e6d7eb;border-radius:16px;padding:26px;margin-bottom:28px}
+.events-search label{display:block;font-family:var(--wp--preset--font-family--heading);font-weight:700;font-size:1.25rem;color:var(--head);margin-bottom:12px}
+.events-search-field{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #bda5c6;border-radius:10px;padding:8px 12px}
+.events-search-field input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:1rem;padding:10px 0;color:#333}
+.events-search-field button,.events-retry{font:inherit;font-weight:700;padding:9px 14px;background:var(--accent);color:#fff;border:0;border-radius:8px;cursor:pointer}
+.lfar-page-events .events-search p{font-size:.875rem;margin:12px 0 16px}
+.events-clear{font-weight:700;padding:8px}
+.event-tags{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0}
+.event-tag{display:inline-block;border:1px solid #d8bfe2;border-radius:16px;padding:4px 10px;background:#fcf7fe;color:#5e2470;font-size:.875rem;line-height:1.5;text-decoration:none}
+.event-tag:hover{background:#eee0f3}
+.events-results-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #e4dbe7;padding-bottom:20px;margin-bottom:28px}
+.events-results-toolbar p,.events-results-toolbar>span{font-size:.875rem;margin:0}
+.events-pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.events-pager a,.events-pager span{min-width:42px;min-height:44px;padding:8px 12px;border:1px solid #d8c7df;border-radius:7px;text-align:center;font-weight:700;text-decoration:none;box-sizing:border-box}
+.events-pager a[aria-current]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.events-pager span{color:#666;background:#f6f3f7}
+.events-bottom-pagination{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:40px}
+.events-bottom-pagination p{font-size:.875rem;margin:0}
+.events-empty{text-align:center;padding:48px 24px;background:#faf6fc;border-radius:16px}
+.events-empty h3{margin-bottom:14px}
+.lfar-page-events .news-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.lfar-page-events .news-card h3{font-size:1.45rem;line-height:1.25;margin:8px 0 14px}
+.lfar-page-events .news-card .event-date{font-family:var(--wp--preset--font-family--heading);font-size:.9375rem;font-weight:700;color:var(--accent);margin-bottom:10px}
+.lfar-page-events .news-card .news-body{padding:20px 5px 0}
+/* Expand the native post link across the card without nesting the hashtag links. */
+.lfar-page-events .events-clickable-card{position:relative;isolation:isolate}
+.lfar-page-events .event-post-link::after{content:"";position:absolute;inset:0;z-index:1;cursor:pointer;border-radius:12px}
+.lfar-page-events .events-clickable-card .event-tag{position:relative;z-index:2}
+.lfar-page-events .event-post-link:focus-visible::after{outline:3px solid var(--accent);outline-offset:5px}
+.lfar-page-events .events-clickable-card:hover .event-post-link{text-decoration:underline}
+.lfar-page-events .events-past .thumb>.tag{background:#fff;color:var(--accent)}
+.lfar-page-events .news-card .thumb{aspect-ratio:4/3;background:#eee5f1}
+.lfar-page-events .news-card .thumb img{height:100%;object-fit:cover}
+.lfar-page-events .news-card .thumb img.events-image-failed{visibility:hidden}
+.events-image-unavailable{position:absolute;inset:45% 12px auto;text-align:center;color:#51365d;font-size:1rem}
+.events-error{border-left:4px solid #9c3333;padding:16px;background:#fff4f4}
+.events-error[hidden]{display:none}
+.events-count{scroll-margin-top:130px}
+#events-results[aria-busy="true"]::before{content:"Loading past events…";display:block;padding:12px 0;font-weight:700;color:var(--accent)}
+.events-search-field:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.lfar-events-archive :is(a,button,input):focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(max-width:991px){.lfar-page-events .news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lfar-page-events .news-grid{grid-template-columns:1fr}.lfar-page-events .events-search{padding:18px}.events-search-field{flex-wrap:wrap}.events-search-field input{flex-basis:100%}.events-pager a,.events-pager span{padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.lfar-page-events *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

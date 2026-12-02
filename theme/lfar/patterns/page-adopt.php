@@ -110,7 +110,7 @@
 <!-- wp:html -->
 <ul class="stories">
 <li class="story" data-anim="fade-up">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="A woman kneeling in a sunny field, greeting a happy tan dog" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/about-hero-bg.webp' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="A woman kneeling in a sunny field, greeting a happy tan dog" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/about-hero-bg.webp' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Luna</h4>
 <p class="story-meta">Adopted 2025 · Atwater Village</p>
@@ -118,7 +118,7 @@
 </div>
 </li>
 <li class="story" data-anim="fade-up">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="Three people sitting together with a small white and tan dog" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/three-volunteers-sitting-with-a-dog.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="Three people sitting together with a small white and tan dog" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/three-volunteers-sitting-with-a-dog.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Rosie</h4>
 <p class="story-meta">Adopted 2024 · Los Feliz</p>
@@ -126,7 +126,7 @@
 </div>
 </li>
 <li class="story" data-anim="fade-up">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="A family of four with their brown and white puppy" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/pepper-a-brown-and-white-puppy-with-her-new-fami.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="A family of four with their brown and white puppy" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/pepper-a-brown-and-white-puppy-with-her-new-fami.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Pepper</h4>
 <p class="story-meta">Adopted 2025 · Silver Lake</p>
@@ -134,7 +134,7 @@
 </div>
 </li>
 <li class="story" hidden="">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="A man holding a small tan dog in his kitchen" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-man-holding-a-small-tan-dog-in-his-kitchen.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="A man holding a small tan dog in his kitchen" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-man-holding-a-small-tan-dog-in-his-kitchen.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Chico</h4>
 <p class="story-meta">Adopted 2025 · Echo Park</p>
@@ -142,7 +142,7 @@
 </div>
 </li>
 <li class="story" hidden="">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="A woman in red glasses cuddling a black and white puppy" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-woman-in-red-glasses-cuddling-a-black-and-whit.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="A woman in red glasses cuddling a black and white puppy" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-woman-in-red-glasses-cuddling-a-black-and-whit.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Oreo</h4>
 <p class="story-meta">Adopted 2025 · Glendale</p>
@@ -150,7 +150,7 @@
 </div>
 </li>
 <li class="story" hidden="">
-<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytales</span><img alt="A brown and white puppy with floppy ears, held up by his family" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-brown-and-white-puppy-with-floppy-ears-held-up.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
+<a class="thumb" href="#"><span class="tag update"><svg aria-hidden="true" class="ig" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2"></circle><circle class="dot" cx="17.3" cy="6.7" r="1.1"></circle></svg>#happytails</span><img alt="A brown and white puppy with floppy ears, held up by his family" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/a-brown-and-white-puppy-with-floppy-ears-held-up.jpg' ) ); ?>"/><span class="overlay-mask">View on Instagram</span></a>
 <div class="story-body">
 <h4>Moose</h4>
 <p class="story-meta">Adopted 2024 · Highland Park</p>
@@ -162,11 +162,11 @@
 
 <!-- wp:group {"className":"stories-close lfar-anim-fade-up"} -->
 <div class="wp-block-group stories-close lfar-anim-fade-up"><!-- wp:html -->
-<button class="btn" id="tales-btn" type="button">See more Happy Tales</button>
+<button class="btn" id="tails-btn" type="button">See more Happy Tails</button>
 <!-- /wp:html -->
 
-<!-- wp:paragraph {"className":"tales-note"} -->
-<p class="tales-note">Every story here is an Instagram post tagged <strong>#happytales</strong>. On the live site this feed updates on its own whenever LFAR posts a new one.</p>
+<!-- wp:paragraph {"className":"tails-note"} -->
+<p class="tails-note">Every story here is an Instagram post tagged <strong>#happytails</strong>. On the live site this feed updates on its own whenever LFAR posts a new one.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>

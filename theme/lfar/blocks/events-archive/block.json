@@ -1,0 +1,15 @@
+{
+  "apiVersion": 3,
+  "name": "lfar/events-archive",
+  "title": "Past events archive",
+  "category": "widgets",
+  "icon": "search",
+  "description": "Searchable permanent archive, 20 past events per page.",
+  "editorScript": "lfar-events-editor",
+  "attributes": {
+    "label": { "type": "string", "role": "content", "default": "Find a past event" },
+    "placeholder": { "type": "string", "role": "content", "default": "Search captions or #hashtags" },
+    "help": { "type": "string", "role": "content", "default": "Use any word or hashtag; multiple words narrow your search." }
+  },
+  "supports": { "html": false, "multiple": false }
+}

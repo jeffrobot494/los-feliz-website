@@ -235,19 +235,19 @@
 <!-- /wp:html -->
 
 <!-- wp:group {"templateLock":"contentOnly","tagName":"section","className":"fw"} -->
-<section class="wp-block-group fw" id="happy-tales"><!-- wp:html -->
+<section class="wp-block-group fw" id="happy-tails"><!-- wp:html -->
 <div aria-hidden="true" class="watermark l"></div>
 <!-- /wp:html -->
 
 <!-- wp:group {"className":"container"} -->
 <div class="wp-block-group container"><!-- wp:group {"className":"section-heading"} -->
 <div class="wp-block-group section-heading"><!-- wp:heading -->
-<h2 class="wp-block-heading">Happy Tales</h2>
+<h2 class="wp-block-heading">Happy Tails</h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"row"} -->
-<div class="wp-block-group row"><!-- wp:group {"className":"sec-image order-img lfar-anim-fade-down"} -->
+<!-- wp:group {"className":"row lfar-featured-story"} -->
+<div class="wp-block-group row lfar-featured-story"><!-- wp:group {"className":"sec-image order-img lfar-anim-fade-down"} -->
 <div class="wp-block-group sec-image order-img lfar-anim-fade-down"><!-- wp:image {"className":"border-irregular"} -->
 <figure class="wp-block-image border-irregular"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/pepper-a-brown-and-white-puppy-with-her-new-fami.jpg' ) ); ?>" alt="Pepper, a brown and white puppy, with her new family"/></figure>
 <!-- /wp:image --></div>
@@ -267,7 +267,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"lfar-a"} -->
-<p class="lfar-a"><a class="btn" href="/adopt/#stories">Read more Happy Tales</a></p>
+<p class="lfar-a"><a class="btn" href="/adopt/#stories">Read more Happy Tails</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

@@ -13,11 +13,11 @@
     });
   }
 
-  // Adopt: when the last Happy Tales are shown, adopt.js swaps the button for a link; point it at LFAR's Instagram.
+  // Adopt: when the last Happy Tails are shown, adopt.js swaps the button for a link; point it at LFAR's Instagram.
   var stories=document.querySelector('#stories ul.stories[data-ig]');
-  var tales=document.getElementById('tales-btn');
-  if(stories && tales){
-    tales.addEventListener('click',function(){
+  var tails=document.getElementById('tails-btn');
+  if(stories && tails){
+    tails.addEventListener('click',function(){
       setTimeout(function(){
         var a=document.querySelector('#stories .stories-close a.btn-ghost[href="#"]');
         if(a){a.href=stories.getAttribute('data-ig');a.target='_blank';a.rel='noopener';a.textContent='See more on Instagram';}

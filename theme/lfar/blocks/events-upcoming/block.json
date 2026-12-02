@@ -1,0 +1,10 @@
+{
+  "apiVersion": 3,
+  "name": "lfar/events-upcoming",
+  "title": "Upcoming events",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "Automatically displays upcoming imported events.",
+  "editorScript": "lfar-events-editor",
+  "supports": { "html": false, "multiple": false }
+}

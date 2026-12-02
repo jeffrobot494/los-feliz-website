@@ -3,7 +3,7 @@
 # Built from the folder that deploy-preview.ps1 assembles; not from the repo directly.
 FROM php:8.2-apache
 
-ARG WP_VERSION=7.1.3
+ARG WP_VERSION=7.1.5
 ARG FLUENTFORM_VERSION=6.2.16
 
 # PHP extensions WordPress uses
@@ -40,6 +40,7 @@ RUN wp core download --version="${WP_VERSION}" --skip-content --path=/var/www/ht
 COPY wp-config.php /var/www/html/wp-config.php
 COPY htaccess /var/www/html/.htaccess
 COPY theme/ /var/www/html/wp-content/themes/lfar/
+COPY plugins/ /var/www/html/wp-content/plugins/
 COPY uploads/ /var/www/html/wp-content/uploads/
 COPY db.sql import-db.php /usr/local/lib/lfar/
 COPY docker-entrypoint.sh /usr/local/bin/lfar-entrypoint

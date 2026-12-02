@@ -243,5 +243,5 @@ h3, .pet-name{font-size:30px}
 .nav-donate a{text-align:center}
 }
 figure.hero-bg>img{object-position:50% 35%}
-#happy-tales{padding-top:var(--lfar-section);padding-bottom:var(--lfar-section)}
+#happy-tails{padding-top:var(--lfar-section);padding-bottom:var(--lfar-section)}
 a:where(.lfar-stretch){color:inherit}

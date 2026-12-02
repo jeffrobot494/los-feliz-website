@@ -83,7 +83,7 @@ body { padding-bottom: 72px; }
 }
 /* Body copy from 768 up. The 992-only block left tablet at the old 16px. */
 @media (min-width: 768px) {
-	.fw p:not(.header-p):not(.eyebrow):not(.subhead):not(.stories-sub):not(.person-role):not(.pet-facts):not(.fine):not(.src):not(.tales-note):not(.feed-note):not(.step-when):not(.mission-text),
+	.fw p:not(.header-p):not(.eyebrow):not(.subhead):not(.stories-sub):not(.person-role):not(.pet-facts):not(.fine):not(.src):not(.tails-note):not(.feed-note):not(.step-when):not(.mission-text),
 	.news-body p,
 	.story-body p,
 	.fact-body p,
@@ -262,7 +262,7 @@ h1,
 .story-meta,
 .fine,
 .src,
-.tales-note,
+.tails-note,
 .feed-note,
 .nl-note,
 .stat-note,
@@ -454,7 +454,7 @@ h3.pet-name {
 	line-height: 1.2;
 }
 /* Adopt's note uses !important, so the scale has to as well. */
-.tales-note { font-size: var(--lfar-small) !important; }
+.tails-note { font-size: var(--lfar-small) !important; }
 /* Roles and step kickers are eyebrows. The body rule is specific enough to catch them otherwise. */
 .person p.person-role,
 .step p.step-when {

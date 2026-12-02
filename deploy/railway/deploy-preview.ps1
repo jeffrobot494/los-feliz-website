@@ -22,9 +22,16 @@ $repo  = (Resolve-Path (Join-Path $kit '..\..')).Path
 $build = Join-Path $env:LOCALAPPDATA 'lfar-railway'
 
 function Step($msg) { Write-Host "`n== $msg" -ForegroundColor Cyan }
+function Rw {
+  # Calls the railway CLI. Windows PowerShell 5.1 turns anything a program writes to stderr
+  # (even a warning, like the Config-as-Code deprecation notice) into a script-stopping error
+  # under $ErrorActionPreference = 'Stop', so relax it here and judge by $LASTEXITCODE instead.
+  $ErrorActionPreference = 'Continue'
+  & railway @args
+}
 function Run {
   # Runs a railway command, stops the script if it fails
-  & railway @args
+  Rw @args
   if ($LASTEXITCODE -ne 0) { throw "railway $($args -join ' ') failed (exit $LASTEXITCODE)" }
 }
 
@@ -35,12 +42,12 @@ if (-not (Get-Command railway -ErrorAction SilentlyContinue)) {
   npm install -g @railway/cli
   if ($LASTEXITCODE -ne 0) { throw 'Could not install the Railway CLI (npm install -g @railway/cli).' }
 }
-& railway whoami 2>$null | Out-Null
+Rw whoami 2>$null | Out-Null
 if ($LASTEXITCODE -ne 0) {
   Write-Host 'Opening Railway login in your browser...'
   Run login
 }
-& railway whoami
+Rw whoami
 
 # --- Database snapshot -------------------------------------------------------
 Step 'Database snapshot'
@@ -66,6 +73,7 @@ function Copy-Tree($from, $to) {
   $global:LASTEXITCODE = 0
 }
 Copy-Tree (Join-Path $repo 'theme\lfar') (Join-Path $build 'theme')
+Copy-Tree (Join-Path $repo 'plugins\lfar-instagram') (Join-Path $build 'plugins\lfar-instagram')
 Copy-Tree (Join-Path $LocalSite 'app\public\wp-content\uploads') (Join-Path $build 'uploads')
 Copy-Item $sql (Join-Path $build 'db.sql')
 $mb = [math]::Round(((Get-ChildItem -Recurse -File $build | Measure-Object Length -Sum).Sum / 1MB), 1)
@@ -74,7 +82,7 @@ Write-Host "Bundle: $build ($mb MB)"
 Push-Location $build
 try {
   # --- First run: create the Railway project -------------------------------
-  & railway status 2>$null | Out-Null
+  Rw status 2>$null | Out-Null
   if ($LASTEXITCODE -ne 0) {
     Step "Creating Railway project '$Project' (first run only)"
     Run init --name $Project
@@ -88,7 +96,7 @@ try {
       --set 'MYSQLUSER=${{MySQL.MYSQLUSER}}' `
       --set 'MYSQLPASSWORD=${{MySQL.MYSQLPASSWORD}}' `
       --set 'MYSQLDATABASE=${{MySQL.MYSQLDATABASE}}'
-    & railway domain --service $Service --port 8080
+    Rw domain --service $Service --port 8080
     if ($LASTEXITCODE -ne 0) { Run domain --service $Service }
   }
 
@@ -96,10 +104,10 @@ try {
   Step 'Uploading to Railway'
   Run up --service $Service --detach
   Write-Host ''
-  & railway domain --service $Service 2>$null
+  Rw domain --service $Service 2>$null
   Write-Host "`nUploaded. Railway now builds and starts the site (about 3-5 minutes the first time)."
-  Write-Host 'Watch it with:  railway logs --service web   (from the bundle folder), or open the dashboard:'
-  & railway open
+  Write-Host "Watch it with:  railway logs --service $Service   (from the bundle folder), or open the dashboard:"
+  Rw open
 }
 finally {
   Pop-Location

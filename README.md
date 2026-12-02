@@ -7,8 +7,10 @@ mockups it was built from.
 - **`design/`** — the mockups and design explorations (static HTML), browsable in the client gallery.
 - **`tools/check-blocks/`** — checks that the theme's page patterns still pass the block editor's validation.
 
-The theme runs on **WordPress 7.1** with the **Fluent Forms** plugin. No host has been chosen yet;
-development happens on a local WordPress site made with [Local](https://localwp.com/).
+The theme runs on **WordPress 7.1.5** with the **Fluent Forms** plugin. Development happens on a
+local WordPress site made with [Local](https://localwp.com/); the current hosted copy is on Hostinger.
+Local was aligned to the hosted release on November 20, 2026: see
+[the Events testing readiness report](LOCAL-EVENTS-TEST-READINESS.md).
 
 ## What the site does
 
