@@ -1088,6 +1088,10 @@ function lfar_ig_admin_page() {
 			</table>
 			<p><label><input type="checkbox" name="reset_sections" value="1"> Reset the tag lists above to the theme's defaults</label></p>
 
+			<p class="submit">
+				<?php submit_button( 'Save', 'primary', 'save', false ); ?>
+			</p>
+
 			<?php if ( $posts ) : ?>
 			<h2>Saved posts</h2>
 			<p>Tick <strong>Hide</strong> to hide a post in other Instagram sections. Events always follow the configured event tags.</p>
@@ -1119,12 +1123,11 @@ function lfar_ig_admin_page() {
 				<?php endforeach; ?>
 				</tbody>
 			</table>
-			<?php endif; ?>
 
 			<p class="submit">
-				<?php submit_button( 'Save', 'primary', 'save', false ); ?>
-
+				<?php submit_button( 'Save', 'primary', 'save', false, array( 'id' => 'save-bottom' ) ); ?>
 			</p>
+			<?php endif; ?>
 		</form>
 	</div>
 	<?php
